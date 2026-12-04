@@ -1,23 +1,10 @@
 {
   "source": "Rakuten Takarakuji LOTO7 backnumber",
   "source_urls": [
-    "https://takarakuji.rakuten.co.jp/backnumber/loto7/202610/",
-    "https://takarakuji.rakuten.co.jp/backnumber/loto7/202611/"
+    "https://takarakuji.rakuten.co.jp/backnumber/loto7/202611/",
+    "https://takarakuji.rakuten.co.jp/backnumber/loto7/202612/"
   ],
   "observed": [
-    {
-      "round": 704,
-      "date": "2026-11-20",
-      "numbers": [
-        3,
-        4,
-        14,
-        16,
-        28,
-        36,
-        37
-      ]
-    },
     {
       "round": 705,
       "date": "2026-11-27",
@@ -29,6 +16,19 @@
         25,
         31,
         34
+      ]
+    },
+    {
+      "round": 706,
+      "date": "2026-12-04",
+      "numbers": [
+        3,
+        9,
+        12,
+        21,
+        25,
+        30,
+        35
       ]
     }
   ]
